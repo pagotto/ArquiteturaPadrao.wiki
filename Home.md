@@ -1,1 +1,1 @@
-Welcome to the ArquiteturaPadrao wiki!
+Projeto base para criação de novos projetos.
